@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Functions {
+class Functions {
     static int sum(int a, int b){
         int sum = a+b;
         return sum;

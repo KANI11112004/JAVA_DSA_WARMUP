@@ -1,4 +1,4 @@
-public class VariablesAndDatatypes {
+class VariablesAndDatatypes {
     public static void main(String[] args) {
         int num = 21;
         long population = 1400000000L;

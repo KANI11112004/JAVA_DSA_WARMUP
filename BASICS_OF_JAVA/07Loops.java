@@ -1,4 +1,4 @@
-public class Loops {
+class Loops {
     public static void main(String[] args) {
         
         //for loop (printing 1 to 10)

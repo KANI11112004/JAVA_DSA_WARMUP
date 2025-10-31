@@ -1,6 +1,6 @@
 package METHODS_AND_FUNCTIONS;
 
-public class MethodOverloading {
+class MethodOverloading {
     //Overloaded methods for addition
 
     static int add(int a, int b){

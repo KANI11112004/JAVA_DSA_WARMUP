@@ -1,6 +1,6 @@
 package METHODS_AND_FUNCTIONS;
 
-public class ReturnValues {
+class ReturnValues {
     //Method to find maximum of two numbers
     static int max(int a, int b){
         if(a>b){

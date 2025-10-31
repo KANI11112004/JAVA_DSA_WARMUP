@@ -5,16 +5,16 @@ The goal of this subfolder is to revise or glance through all basic Java concept
 
 ## 📂 Files Included
 
-| File Name|                            | Description |
-
-| `Hello.java`|                         | Basic program to print a message to the console. |
-| `InputOutput.java`|                   | Demonstrates taking input from the user and displaying output. |
-| `VariablesAndDatatypes.java`          | Shows declaration and use of various data types in Java. |
-| `Typecasting.java` |                  | Covers implicit and explicit type conversions. |
-| `Operators.java` |                    |Demonstrates arithmetic, relational, logical operators. |
-| `Conditionals.java` |                 |Uses `if`, `else if`, and `else` statements to check conditions. |
-| `Loops.java` |                        |Demonstrates `for`, `while`, `do-while` loops. |
-| `Functions.java` |                    |Example of creating and calling functions in Java. |
+| File Name|                            | Description |<br>
+<br>
+| `HelloWorld.java`|                    | Basic program to print a message to the console. | <br>
+| `InputOutput.java`|                   | Demonstrates taking input from the user and displaying output. |<br>
+| `VariablesAndDatatypes.java`          | Shows declaration and use of various data types in Java. |<br>
+| `Typecasting.java` |                  | Covers implicit and explicit type conversions. |<br>
+| `Operators.java` |                    |Demonstrates arithmetic, relational, logical operators. |<br>
+| `Conditionals.java` |                 |Uses `if`, `else if`, and `else` statements to check conditions. |<br>
+| `Loops.java` |                        |Demonstrates `for`, `while`, `do-while` loops. |<br>
+| `Functions.java` |                    |Example of creating and calling functions in Java. |<br>
 
 ---
 

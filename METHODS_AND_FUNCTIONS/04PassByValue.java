@@ -1,6 +1,6 @@
 package METHODS_AND_FUNCTIONS;
 
-public class PassByValue {
+class PassByValue {
     static void modify(int a){
         a+=5;
         System.out.println("Inside method modify, a = "+a);

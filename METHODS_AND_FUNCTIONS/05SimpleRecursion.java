@@ -1,7 +1,7 @@
 package METHODS_AND_FUNCTIONS;
 import java.util.Scanner;
 
-public class SimpleRecursion {
+class SimpleRecursion {
 
     //Recursive method to find factorial of a number.
 
