@@ -1,18 +1,15 @@
 # 🔢 Arrays Basics
 
-This folder contains beginner-friendly programs and notes on array fundamentals, including declaration, traversal, and basic operations.
+This folder contains beginner-friendly programs on array fundamentals, including declaration, traversal, and basic operations.
 
 ## 📂 Files
-- ArrayDeclaration.java - Declaration, definition and Initialisation of array 
-- ArrayInputOutput.java – Input and display array elements
-- DefaultValues.java  - Default values of different datatypes of arrays  
-- sum_of_array.java – Sum of elements  
-- max_min_in_array.java – Largest and smallest element  
-- reverse_array.java – Reverse elements  
-- search_element.java – Linear search  
-
-## 🧩 Practice
-- Find second largest element  
-- Count even and odd numbers  
-- Calculate average of array  
-- Copy elements into another array  
+- 01ArrayDeclaration.java - Declaration, definition and Initialisation of array 
+- 02ArrayInputOutput.java – Input and display array elements
+- 03DefaultValues.java  - Default values of different datatypes of arrays  
+- 04SumOfElements.java – Sum of elements  
+- 05MinMaxElement.java – Largest and smallest element  
+- 06ReverseArray.java – Reverse elements  
+- 07SearchElement.java – Linear search
+- 08RotateArray.java - Left or Right rotations
+- 09RemoveDuplicates.java - Removes dupicate elements from a sorted array
+- 10Two_DArrayBasics.java - Introduction to 2-D arrays  
