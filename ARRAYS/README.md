@@ -13,3 +13,10 @@ This folder contains beginner-friendly programs on array fundamentals, including
 - 08RotateArray.java - Left or Right rotations
 - 09RemoveDuplicates.java - Removes dupicate elements from a sorted array
 - 10Two_DArrayBasics.java - Introduction to 2-D arrays  
+
+# Learning Outcomes
+
+- Understand array declaration and initialization
+- Practice user input and some basic programs
+- Understand working with arrays and methods
+- Get an introduction to 2D Arrays 
