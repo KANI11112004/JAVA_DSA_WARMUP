@@ -19,6 +19,13 @@ class Students{
         marks = m;
     }
 
+    //Copy Constructor
+    Students(Students s){
+        this.rollNo = s.rollNo;
+        this.name = s.name;
+        this.marks = s.marks;
+    }
+
     void display(){
         System.out.println("Roll no. : "+rollNo+", Name: "+name+", Marks: "+marks);
     }
@@ -36,5 +43,10 @@ public class Constructor {
         Students s2 = new Students(1,"Ram",98.0);
         System.out.println("The details of student s2: ");
         s2.display();
+
+        //Using copy constructor to create s3 from s2
+        Students s3 = new Students(s2);
+        System.out.println("The details of student s3: ");
+        s3.display();
     }   
 }
