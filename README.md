@@ -5,19 +5,19 @@ Helps build confidence instead of rushing straight into advanced problems.
 
 ## 📂 Topics Covered (Folders)
 
-**Basics of Java/** - Java fundamentals and basic syntax  
+**Basics of Java** - Java fundamentals and basic syntax  
 
-**Methods and Functions/** - Method writing, parameters, return types  
+**Methods and Functions** - Method writing, parameters, return types  
 
-**Number Theory Problems/** - Basic math/numeric problems
+**Number Theory Problems** - Basic math/numeric problems
 
-**Pattern Problems/** - Pattern printing exercises
+**Pattern Problems** - Pattern printing exercises
 
-**Object-Oriented Programming/** - OOP concepts   
+**Object-Oriented Programming** - OOP concepts   
 
-**Arrays/** - Array declaration, operations, traversal, basic problems
+**Arrays** - Array declaration, operations, traversal, basic problems
 
-**Strings/** - String functions, StringBuilder, basic problems
+**Strings** - String functions, StringBuilder, basic problems
 
 
 ## 🛠️ How to Use
@@ -33,7 +33,6 @@ Helps build confidence instead of rushing straight into advanced problems.
 Welcome! Feel free to:
 
 - Improve code quality
-- Fix bugs
 - Create pull requests
 
 ## 📄 License
